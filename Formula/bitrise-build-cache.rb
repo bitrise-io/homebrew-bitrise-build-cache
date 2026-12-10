@@ -1,28 +1,28 @@
 class BitriseBuildCache < Formula
   desc "Bitrise Build Cache CLI — configure remote build cache for Gradle, Bazel, Xcode, and React Native"
   homepage "https://bitrise.io"
-  version "3.22.0"
+  version "3.23.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.22.0/bitrise-build-cache_3.22.0_darwin_arm64.tar.gz"
-      sha256 "f39b8197a1c6c779d64b33ca210abd40d9cf7e4d5732782327843b8302ef1d39"
+      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.23.0/bitrise-build-cache_3.23.0_darwin_arm64.tar.gz"
+      sha256 "f527c4909d5ace448d391fd9528c3f35657bf678b63fb7e5b48eb7599d9fdd60"
     end
     on_intel do
-      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.22.0/bitrise-build-cache_3.22.0_darwin_amd64.tar.gz"
-      sha256 "53b5a8c8e8c083e89e8d34a032251b6d3f7c1e24cf782f16c1c9ff8c99ab7d97"
+      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.23.0/bitrise-build-cache_3.23.0_darwin_amd64.tar.gz"
+      sha256 "1cd81a0ceb829561e404b1e6c15bedc4a24e38399619234c817109e629e11dcf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.22.0/bitrise-build-cache_3.22.0_linux_arm64.tar.gz"
-      sha256 "3ee142f5bd60a0b0f86099064016cfffff2c409bb075fec978fb28cf927ff916"
+      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.23.0/bitrise-build-cache_3.23.0_linux_arm64.tar.gz"
+      sha256 "f17a4e6cf64aae28365367e196a244edab018df477b6cbb899f90533c16d70a7"
     end
     on_intel do
-      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.22.0/bitrise-build-cache_3.22.0_linux_amd64.tar.gz"
-      sha256 "324344292bde878ef3cdda6ec76a36ed05e5c7434e63c9717bb790f2bce7bcf1"
+      url "https://github.com/bitrise-io/bitrise-build-cache-cli/releases/download/v3.23.0/bitrise-build-cache_3.23.0_linux_amd64.tar.gz"
+      sha256 "3295729220ea45c30ce316f9bb8b8a17dcb029cc76bb04eddf2b3fedc997863c"
     end
   end
 
